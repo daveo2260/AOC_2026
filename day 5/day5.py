@@ -28,13 +28,6 @@ def parse(inp, command):
         return result
 
 found = {0}
-# Parse requirements for each input
-#for i in range(1):
-#    for input in inputs:
-#        current = found.copy()
-#        for num in current:
-#            found.add(parse(num, input))
-
 for i in range(3):
     current = found.copy()
     for num in current:
@@ -48,7 +41,6 @@ print("Part A:", total)
 found = {0}
 previous = set()
 while found != previous:
-#for i in range(2):
     previous = found.copy()
     current = found.copy()
     for num in current:
