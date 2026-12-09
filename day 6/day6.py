@@ -1,4 +1,5 @@
 from math import sqrt
+
 with open("day 6/input.txt", "r") as f:
     inputs = f.read()
 inputs = inputs.split()
@@ -21,7 +22,7 @@ seen = set()
 for node, cons in nodes.items():
     if len(cons) == 2:
         start = node
-        next = list(cons)[0]
+        next = list(cons)[0]  # noqa: RUF015
         seen.add(start)
         seen.add(next)
         break
@@ -62,7 +63,7 @@ seen = set()
 for node, cons in nodes.items():
     if len(cons) == 2:
         start = node
-        next = list(cons)[0]
+        next = list(cons)[0]  # noqa: RUF015
         map[0][0] = start
         map[0][1] = next
         seen.add(start)
@@ -81,7 +82,7 @@ for i in range(1, size - 1):
 for i in range(1, size):
     for j in range(size):
         adjacent = nodes[map[i-1][j]]
-        unseen = [x for x in adjacent if x not in seen][0]
+        unseen = [x for x in adjacent if x not in seen][0]  # noqa: RUF015
         seen.add(unseen)
         map[i][j] = unseen
 
